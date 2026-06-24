@@ -1,0 +1,67 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/*body{
+    background-image:url(Images2/orange2.jpg) ;
+    background-repeat: repeat-x;
+    background-size: 2000px;
+}*/
+
+.page{
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+h1{
+    text-wrap: nowrap;
+
+}
+.form1 input[type=email]{
+    width: 100%;
+    padding: 15px;
+    border: 1px solid rgb(120, 120,120);
+}
+.form1 input[type=email]:focus{
+    outline: none;
+}
+.form1 input[type=password]:focus{
+    outline: none;
+}
+
+.form1 input[type=password]{
+      width: 100%;
+    padding: 15px;
+    border: 1px solid rgb(120, 120,120);
+}
+.form1 input[type=submit]{
+    width: 112%;
+    padding: 13px;
+    background-color: orange;
+    color: white;
+    font-family: "Roboto", Arial, sans-serif;
+}
+.login_page{
+    position: absolute;
+    top: -70px;
+    right: 57px;
+    color: black;
+    font-family: "Roboto", Arial, sans-serif;
+}
+p{
+    position: relative;
+    left: 20px;
+}
+a{
+    position: relative;
+    left: 20px;
+    top: -20px;
+    text-decoration: none;
+    color: rgb(70, 70, 255);
+}
+
+
